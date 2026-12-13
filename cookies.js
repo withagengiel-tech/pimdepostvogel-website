@@ -68,7 +68,10 @@
       if (k === 'ja') {
         laadAnalytics();
       } else if (oud === 'ja') {
-        // Toestemming ingetrokken: cookies weg en pagina zonder Analytics herladen.
+        // Toestemming ingetrokken: Analytics direct stoppen, cookies weg en zonder Analytics herladen.
+        if (window.dataLayer) {
+          (function () { dataLayer.push(arguments); })('consent', 'update', { analytics_storage: 'denied' });
+        }
         wisGaCookies();
         location.reload();
       }
@@ -94,6 +97,7 @@
 
   var keuze = lees();
   if (keuze === 'ja') laadAnalytics();
+  else wisGaCookies(); // zonder toestemming nooit Analytics-cookies laten staan
   if (!keuze) {
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', toonBanner);
     else toonBanner();
