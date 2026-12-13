@@ -15,13 +15,16 @@
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="fonts/poppins-Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="video/pim-header-poster.jpg" as="image">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#inhoud">Naar de inhoud</a>
 
 <header class="hero">
-  <img class="hero__bg" src="img/landschap.svg" alt="">
+  <video class="hero__video" muted playsinline preload="auto" poster="video/pim-header-poster.jpg" aria-hidden="true">
+    <source src="video/pim-header.mp4" type="video/mp4">
+  </video>
   <div class="hero__inner">
     <div class="hero__tekst">
       <h1>Pim de postvogel</h1>
@@ -31,9 +34,18 @@
         Kijk op YouTube
       </a>
     </div>
-    <img class="hero__pim" src="img/pim.svg" width="360" height="373" alt="Pim de postvogel, een gele vogel met een rood petje en een bruine posttas">
   </div>
 </header>
+<script>
+  (function () {
+    var v = document.querySelector('.hero__video');
+    if (!v) return;
+    var rustig = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (rustig) return; /* toont het eindbeeld (poster) zonder beweging */
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+  })();
+</script>
 
 <main id="inhoud">
   <section class="sectie sectie--licht" aria-labelledby="leren">
