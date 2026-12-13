@@ -1,8 +1,8 @@
-/* Cookiekeuze en Google Analytics.
-   Google Analytics wordt pas geladen nadat een bezoeker op "Akkoord" klikt.
+/* Cookiekeuze, Google Tag Manager en Google Analytics.
+   Tag Manager (en daarmee Google Analytics) wordt pas geladen nadat een bezoeker op "Akkoord" klikt.
    Zonder keuze of bij "Liever niet" wordt er niets van Google geladen. */
 (function () {
-  var GA_ID = 'G-8LWG3FZZZB';
+  var GTM_ID = 'GTM-W98C2CK6'; // GA4 (G-8LWG3FZZZB) wordt via Tag Manager geladen
   var KEY = 'pim-cookies';
 
   function lees() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
@@ -12,21 +12,18 @@
     if (window.__pimGA) return;
     window.__pimGA = true;
     window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { dataLayer.push(arguments); };
+    function gtag() { dataLayer.push(arguments); }
+    // Alleen statistieken; alles voor advertenties blijft uit.
     gtag('consent', 'default', {
       analytics_storage: 'granted',
       ad_storage: 'denied',
       ad_user_data: 'denied',
       ad_personalization: 'denied'
     });
-    gtag('js', new Date());
-    gtag('config', GA_ID, {
-      allow_google_signals: false,
-      allow_ad_personalization_signals: false
-    });
+    dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
     var s = document.createElement('script');
     s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_ID;
     document.head.appendChild(s);
   }
 
@@ -84,7 +81,7 @@
     var a = e.target.closest && e.target.closest('a.afl');
     if (!a || !window.__pimGA) return;
     var t = a.querySelector('.afl__titel');
-    gtag('event', 'aflevering_klik', { aflevering: t ? t.textContent : a.href });
+    window.dataLayer.push({ event: 'aflevering_klik', aflevering: t ? t.textContent : a.href });
   });
 
   // Knop "Cookie-instellingen" in de voettekst.
