@@ -60,6 +60,9 @@ h2{margin:0 0 12px;font-size:clamp(28px,4vw,40px);line-height:1.15;font-weight:7
 .ouders li{margin:6px 0}
 
 .cta{text-align:center}
+.volg{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.knop--ig{background:#C13584;box-shadow:0 4px 0 #7A1E52}.knop--ig:hover{background:#A02C6E}
+.knop--fb{background:#1877F2;box-shadow:0 4px 0 #0E4FA8}.knop--fb:hover{background:#1466D8}
 .cta p{margin:0 auto 28px;max-width:560px;font-size:19px;color:var(--tekst)}
 
 /* Footer */
