@@ -23,7 +23,7 @@ a:hover{color:#1F4468}
 .hero__inner{position:relative;max-width:1180px;margin:0 auto;padding:48px 24px 72px;width:100%}
 .hero__tekst{max-width:520px;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
 h1{margin:0;font-size:clamp(44px,6vw,76px);line-height:1.05;font-weight:700;color:var(--rood);
-  text-shadow:6px 0 0 #fff,4.2px 4.2px 0 #fff,0 6px 0 #fff,-4.2px 4.2px 0 #fff,-6px 0 0 #fff,-4.2px -4.2px 0 #fff,0 -6px 0 #fff,4.2px -4.2px 0 #fff}
+  -webkit-text-stroke:12px #fff;paint-order:stroke fill;text-shadow:0 3px 10px rgba(31,53,80,.18)}
 .hero__intro{margin:0;font-size:clamp(17px,1.7vw,21px);font-weight:600;background:rgba(255,255,255,.9);padding:16px 20px;border-radius:16px;text-wrap:pretty}
 
 /* Smal scherm: tekst boven, video eronder op ware grootte */
