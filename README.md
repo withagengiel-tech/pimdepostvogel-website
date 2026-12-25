@@ -1,8 +1,10 @@
-# pimdepostvogel.nl
+# pimderpostvogel.de
 
-Statische website van Pim de postvogel. Gehost als Static Site op Render.
+Deutsche Website von Pim der Postvogel (Branch `de`). Die niederländische Website pimdepostvogel.nl steht auf `main`.
 
-- Build command: (leeg)
+Gehostet als eigene Static Site auf Render, die von diesem Branch deployt.
+
+- Build command: (leer)
 - Publish directory: `.`
 
-Geen cookies, geen trackers, geen externe bestanden.
+Keine Cookies, keine Tracker, keine externen Dateien.

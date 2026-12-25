@@ -1,16 +1,16 @@
 <!doctype html>
-<html lang="nl">
+<html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pim de postvogel – vrolijke leerfilmpjes voor peuters en kleuters</title>
-<meta name="description" content="Pim de postvogel bezorgt elke aflevering een pakje. Korte, vrolijke filmpjes in het Nederlands waarmee kinderen tot 7 jaar kleuren, vormen, cijfers en dieren leren.">
-<link rel="canonical" href="https://www.pimdepostvogel.nl/">
+<title>Pim der Postvogel – fröhliche Lernvideos für Kleinkinder und Kindergartenkinder</title>
+<meta name="description" content="Pim der Postvogel bringt in jeder Folge ein Päckchen. Kurze, fröhliche Lernvideos auf Deutsch, mit denen Kinder bis 7 Jahre Farben, Formen, Zahlen, Buchstaben und Tiere lernen.">
+<link rel="canonical" href="https://www.pimderpostvogel.de/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Pim de postvogel">
-<meta property="og:description" content="Tring tring, post van Pim! Vrolijke leerfilmpjes voor peuters en kleuters.">
-<meta property="og:url" content="https://www.pimdepostvogel.nl/">
-<meta property="og:image" content="https://www.pimdepostvogel.nl/img/og-pim.png">
+<meta property="og:title" content="Pim der Postvogel">
+<meta property="og:description" content="Kling kling, Post von Pim! Fröhliche Lernvideos für Kleinkinder und Kindergartenkinder.">
+<meta property="og:url" content="https://www.pimderpostvogel.de/">
+<meta property="og:image" content="https://www.pimderpostvogel.de/img/og-pim.png">
 <meta name="theme-color" content="#8FD3F7">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#inhoud">Naar de inhoud</a>
+<a class="skip" href="#inhoud">Zum Inhalt</a>
 
 <header class="hero">
   <video class="hero__video" muted playsinline preload="auto" poster="video/pim-header-poster.jpg" aria-hidden="true">
@@ -27,11 +27,11 @@
   </video>
   <div class="hero__inner">
     <div class="hero__tekst">
-      <h1>Pim de postvogel</h1>
-      <p class="hero__intro">Tring tring, post van Pim! In elke aflevering bezorgt Pim een pakje. Raad mee wat erin zit, leer kleuren, vormen, cijfers en dieren, en zing het liedje mee.</p>
-      <a class="knop" href="https://www.youtube.com/@PimDePostvogel" target="_blank" rel="noopener noreferrer">
+      <h1>Pim der Postvogel</h1>
+      <p class="hero__intro">Kling kling, Post von Pim! In jeder Folge bringt Pim ein Päckchen. Rate mit, was drin ist, lerne Farben, Formen, Zahlen, Buchstaben und Tiere und sing das Lied mit.</p>
+      <a class="knop" href="https://www.youtube.com/@PimDerPostvogel" target="_blank" rel="noopener noreferrer">
         <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10,9 15.5,12 10,15" fill="#fff"/></svg>
-        Kijk op YouTube
+        Auf YouTube ansehen
       </a>
     </div>
   </div>
@@ -41,7 +41,7 @@
     var v = document.querySelector('.hero__video');
     if (!v) return;
     var rustig = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (rustig) return; /* toont het eindbeeld (poster) zonder beweging */
+    if (rustig) return; /* zeigt das Standbild (Poster) ohne Bewegung */
     var p = v.play();
     if (p && p.catch) p.catch(function () {});
   })();
@@ -50,23 +50,28 @@
 <main id="inhoud">
   <section class="sectie sectie--licht" aria-labelledby="leren">
     <div class="wrap">
-      <h2 id="leren">Wat leren kinderen met Pim?</h2>
-      <p class="lead">Elke aflevering duurt ongeveer anderhalve minuut. Kort genoeg voor kleine kijkers, en met een liedje aan het eind dat blijft hangen.</p>
+      <h2 id="leren">Was lernen Kinder mit Pim?</h2>
+      <p class="lead">Jede Folge dauert etwa anderthalb Minuten. Kurz genug für kleine Zuschauer, und am Ende gibt es ein Lied, das im Ohr bleibt.</p>
       <div class="kaarten">
         <article class="kaart">
           <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="20" cy="22" r="14" fill="#D32F2F"/><rect x="40" y="8" width="26" height="26" rx="3" fill="#1E88E5"/><polygon points="36,40 56,68 16,68" fill="#FFD54F"/></svg>
-          <h3>Kleuren en vormen</h3>
-          <p>Rood en rond, een blauw vierkant, een gele driehoek: in 24 afleveringen ontdekken kinderen alle basiskleuren en vormen.</p>
+          <h3>Farben und Formen</h3>
+          <p>Ein roter Kreis, ein blaues Quadrat, ein gelbes Dreieck: In 24 Folgen entdecken Kinder alle Grundfarben und Formen.</p>
         </article>
         <article class="kaart">
           <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="4" y="14" width="64" height="44" rx="10" fill="#FFD54F"/><text x="36" y="47" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="700" font-size="28" fill="#1F3550">123</text></svg>
-          <h3>Cijfers en tellen</h3>
-          <p>Van 0 tot en met 10: Pim telt samen met je kind wat er in het pakje zit.</p>
+          <h3>Zahlen und Zählen</h3>
+          <p>Von 0 bis 10: Pim zählt zusammen mit deinem Kind, was im Päckchen ist.</p>
         </article>
         <article class="kaart">
           <svg viewBox="0 0 72 72" aria-hidden="true"><ellipse cx="36" cy="46" rx="16" ry="14" fill="#8D6E63"/><circle cx="16" cy="28" r="7" fill="#8D6E63"/><circle cx="28" cy="16" r="7" fill="#8D6E63"/><circle cx="44" cy="16" r="7" fill="#8D6E63"/><circle cx="56" cy="28" r="7" fill="#8D6E63"/></svg>
-          <h3>Dieren</h3>
-          <p>Op bezoek in de dierentuin en op de boerderij. Welk dier hoor je, en hoe ziet het eruit?</p>
+          <h3>Tiere</h3>
+          <p>Zu Besuch im Zoo, auf dem Bauernhof und unter Wasser. Welches Tier hörst du, und wie sieht es aus?</p>
+        </article>
+        <article class="kaart">
+          <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="6" y="14" width="28" height="44" rx="6" fill="#1E88E5"/><rect x="38" y="14" width="28" height="44" rx="6" fill="#D32F2F"/><text x="20" y="45" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="700" font-size="24" fill="#fff">A</text><text x="52" y="45" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="700" font-size="24" fill="#fff">B</text></svg>
+          <h3>Buchstaben und Gemüse</h3>
+          <p>Von A bis Z mit dem Alphabet-Lied, und dazu zehn Folgen über Gemüse vom Bauernhof.</p>
         </article>
       </div>
     </div>
@@ -74,141 +79,142 @@
 
   <section class="sectie" aria-labelledby="afleveringen" id="afleveringen-lijst">
     <div class="wrap">
-      <h2 id="afleveringen">Alle afleveringen op YouTube</h2>
-      <p class="lead">Kies een aflevering: Pim brengt een pakje in een kleur en een vorm. Klik op een kaartje om de aflevering op YouTube te bekijken.</p>
+      <h2 id="afleveringen">Farben und Formen auf YouTube</h2>
+      <p class="lead">Such dir eine Folge aus: Pim bringt ein Päckchen in einer Farbe und einer Form. Klick auf ein Bild, um die Folge auf YouTube anzusehen.</p>
       <ul class="afl-lijst">
-        <li><a class="afl" href="https://youtu.be/ydZ915skPJ8" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/rood-cirkel.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Rood en rond!">
-          <span class="afl__titel">Rood en rond!</span>
-          <span class="afl__sub">rood · cirkel</span>
+        <li><a class="afl" href="https://youtu.be/r4u4kczwbxw" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/rood-cirkel.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein roter Kreis!">
+          <span class="afl__titel">Ein roter Kreis!</span>
+          <span class="afl__sub">rot · Kreis</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/rNU7pQGQZi8" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/rood-vierkant.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een rood vierkant!">
-          <span class="afl__titel">Een rood vierkant!</span>
-          <span class="afl__sub">rood · vierkant</span>
+        <li><a class="afl" href="https://youtu.be/-ilOqsBrB7g" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/rood-vierkant.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein rotes Quadrat!">
+          <span class="afl__titel">Ein rotes Quadrat!</span>
+          <span class="afl__sub">rot · Quadrat</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/LHExMZn-v2M" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/rood-driehoek.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een rode driehoek!">
-          <span class="afl__titel">Een rode driehoek!</span>
-          <span class="afl__sub">rood · driehoek</span>
+        <li><a class="afl" href="https://youtu.be/4oFLuNMpscU" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/rood-driehoek.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein rotes Dreieck!">
+          <span class="afl__titel">Ein rotes Dreieck!</span>
+          <span class="afl__sub">rot · Dreieck</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/lr0MP1KWpGo" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/blauw-cirkel.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Blauw en rond!">
-          <span class="afl__titel">Blauw en rond!</span>
-          <span class="afl__sub">blauw · cirkel</span>
+        <li><a class="afl" href="https://youtu.be/JVX0BIAbPJ4" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/blauw-cirkel.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein blauer Kreis!">
+          <span class="afl__titel">Ein blauer Kreis!</span>
+          <span class="afl__sub">blau · Kreis</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/FsWfJ8NFoPw" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/blauw-vierkant.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een blauw vierkant!">
-          <span class="afl__titel">Een blauw vierkant!</span>
-          <span class="afl__sub">blauw · vierkant</span>
+        <li><a class="afl" href="https://youtu.be/vIFhweL5Mew" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/blauw-vierkant.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein blaues Quadrat!">
+          <span class="afl__titel">Ein blaues Quadrat!</span>
+          <span class="afl__sub">blau · Quadrat</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/ka7QIPfPZY0" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/blauw-driehoek.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een blauwe driehoek!">
-          <span class="afl__titel">Een blauwe driehoek!</span>
-          <span class="afl__sub">blauw · driehoek</span>
+        <li><a class="afl" href="https://youtu.be/LRZ_Twtc4Q0" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/blauw-driehoek.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein blaues Dreieck!">
+          <span class="afl__titel">Ein blaues Dreieck!</span>
+          <span class="afl__sub">blau · Dreieck</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/a4ytQTaJZLU" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/geel-cirkel.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Geel en rond!">
-          <span class="afl__titel">Geel en rond!</span>
-          <span class="afl__sub">geel · cirkel</span>
+        <li><a class="afl" href="https://youtu.be/lK3pZgxziV8" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/geel-cirkel.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein gelber Kreis!">
+          <span class="afl__titel">Ein gelber Kreis!</span>
+          <span class="afl__sub">gelb · Kreis</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/xrebeVfT4P0" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/geel-vierkant.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een geel vierkant!">
-          <span class="afl__titel">Een geel vierkant!</span>
-          <span class="afl__sub">geel · vierkant</span>
+        <li><a class="afl" href="https://youtu.be/TixFhSvoQu0" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/geel-vierkant.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein gelbes Quadrat!">
+          <span class="afl__titel">Ein gelbes Quadrat!</span>
+          <span class="afl__sub">gelb · Quadrat</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/cYi4cqpnbq0" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/geel-driehoek.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een gele driehoek!">
-          <span class="afl__titel">Een gele driehoek!</span>
-          <span class="afl__sub">geel · driehoek</span>
+        <li><a class="afl" href="https://youtu.be/Wb8KZDCcd14" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/geel-driehoek.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein gelbes Dreieck!">
+          <span class="afl__titel">Ein gelbes Dreieck!</span>
+          <span class="afl__sub">gelb · Dreieck</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/sJUt_uUN7gc" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/bruin-cirkel.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Bruin en rond!">
-          <span class="afl__titel">Bruin en rond!</span>
-          <span class="afl__sub">bruin · cirkel</span>
+        <li><a class="afl" href="https://youtu.be/TKHyoFp7fwg" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/bruin-cirkel.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein brauner Kreis!">
+          <span class="afl__titel">Ein brauner Kreis!</span>
+          <span class="afl__sub">braun · Kreis</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/d-smp7wMHk8" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/bruin-vierkant.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een bruin vierkant!">
-          <span class="afl__titel">Een bruin vierkant!</span>
-          <span class="afl__sub">bruin · vierkant</span>
+        <li><a class="afl" href="https://youtu.be/UG_T8Q6WYdk" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/bruin-vierkant.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein braunes Quadrat!">
+          <span class="afl__titel">Ein braunes Quadrat!</span>
+          <span class="afl__sub">braun · Quadrat</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/skNXhJERHF8" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/bruin-driehoek.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een bruine driehoek!">
-          <span class="afl__titel">Een bruine driehoek!</span>
-          <span class="afl__sub">bruin · driehoek</span>
+        <li><a class="afl" href="https://youtu.be/tQJ5NE4W8nI" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/bruin-driehoek.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein braunes Dreieck!">
+          <span class="afl__titel">Ein braunes Dreieck!</span>
+          <span class="afl__sub">braun · Dreieck</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/E0fuTWXr7y4" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/roze-cirkel.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Roze en rond!">
-          <span class="afl__titel">Roze en rond!</span>
-          <span class="afl__sub">roze · cirkel</span>
+        <li><a class="afl" href="https://youtu.be/8O3WAai2Mes" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/roze-cirkel.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein rosa Kreis!">
+          <span class="afl__titel">Ein rosa Kreis!</span>
+          <span class="afl__sub">rosa · Kreis</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/8K57Y2SP6oU" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/roze-vierkant.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een roze vierkant!">
-          <span class="afl__titel">Een roze vierkant!</span>
-          <span class="afl__sub">roze · vierkant</span>
+        <li><a class="afl" href="https://youtu.be/bK9YHHmec24" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/roze-vierkant.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein rosa Quadrat!">
+          <span class="afl__titel">Ein rosa Quadrat!</span>
+          <span class="afl__sub">rosa · Quadrat</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/RUaWTn-3RmY" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/roze-driehoek.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een roze driehoek!">
-          <span class="afl__titel">Een roze driehoek!</span>
-          <span class="afl__sub">roze · driehoek</span>
+        <li><a class="afl" href="https://youtu.be/W7s4NiHX-vk" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/roze-driehoek.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein rosa Dreieck!">
+          <span class="afl__titel">Ein rosa Dreieck!</span>
+          <span class="afl__sub">rosa · Dreieck</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/INVNFdcjVb8" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/oranje-cirkel.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Oranje en rond!">
-          <span class="afl__titel">Oranje en rond!</span>
-          <span class="afl__sub">oranje · cirkel</span>
+        <li><a class="afl" href="https://youtu.be/xgmO6kqBdS4" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/oranje-cirkel.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein oranger Kreis!">
+          <span class="afl__titel">Ein oranger Kreis!</span>
+          <span class="afl__sub">orange · Kreis</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/YQTWLdSfeHE" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/oranje-vierkant.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een oranje vierkant!">
-          <span class="afl__titel">Een oranje vierkant!</span>
-          <span class="afl__sub">oranje · vierkant</span>
+        <li><a class="afl" href="https://youtu.be/_PbX0-Ng-RU" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/oranje-vierkant.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein oranges Quadrat!">
+          <span class="afl__titel">Ein oranges Quadrat!</span>
+          <span class="afl__sub">orange · Quadrat</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/jtEFaEDt8HA" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/oranje-driehoek.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een oranje driehoek!">
-          <span class="afl__titel">Een oranje driehoek!</span>
-          <span class="afl__sub">oranje · driehoek</span>
+        <li><a class="afl" href="https://youtu.be/-qGNganQZ_Y" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/oranje-driehoek.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein oranges Dreieck!">
+          <span class="afl__titel">Ein oranges Dreieck!</span>
+          <span class="afl__sub">orange · Dreieck</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/P77Z-KL7jMs" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/wit-cirkel.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Wit en rond!">
-          <span class="afl__titel">Wit en rond!</span>
-          <span class="afl__sub">wit · cirkel</span>
+        <li><a class="afl" href="https://youtu.be/o7M_UnB4FoI" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/wit-cirkel.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein weißer Kreis!">
+          <span class="afl__titel">Ein weißer Kreis!</span>
+          <span class="afl__sub">weiß · Kreis</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/YmmEfo4VGQ4" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/wit-vierkant.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een wit vierkant!">
-          <span class="afl__titel">Een wit vierkant!</span>
-          <span class="afl__sub">wit · vierkant</span>
+        <li><a class="afl" href="https://youtu.be/XfhgQ797Oms" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/wit-vierkant.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein weißes Quadrat!">
+          <span class="afl__titel">Ein weißes Quadrat!</span>
+          <span class="afl__sub">weiß · Quadrat</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/Vrw7vLV6bgQ" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/wit-driehoek.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een witte driehoek!">
-          <span class="afl__titel">Een witte driehoek!</span>
-          <span class="afl__sub">wit · driehoek</span>
+        <li><a class="afl" href="https://youtu.be/EnKQyJ5uiAE" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/wit-driehoek.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein weißes Dreieck!">
+          <span class="afl__titel">Ein weißes Dreieck!</span>
+          <span class="afl__sub">weiß · Dreieck</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/FjQMekNh9pg" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/zwart-cirkel.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Zwart en rond!">
-          <span class="afl__titel">Zwart en rond!</span>
-          <span class="afl__sub">zwart · cirkel</span>
+        <li><a class="afl" href="https://youtu.be/NJukYXhw2Z4" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/zwart-cirkel.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein schwarzer Kreis!">
+          <span class="afl__titel">Ein schwarzer Kreis!</span>
+          <span class="afl__sub">schwarz · Kreis</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/44ZqGb45BzQ" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/zwart-vierkant.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een zwart vierkant!">
-          <span class="afl__titel">Een zwart vierkant!</span>
-          <span class="afl__sub">zwart · vierkant</span>
+        <li><a class="afl" href="https://youtu.be/NXsbfVgaqRI" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/zwart-vierkant.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein schwarzes Quadrat!">
+          <span class="afl__titel">Ein schwarzes Quadrat!</span>
+          <span class="afl__sub">schwarz · Quadrat</span>
         </a></li>
-        <li><a class="afl" href="https://youtu.be/DIzBtmJKRfM" target="_blank" rel="noopener noreferrer">
-          <img src="img/afleveringen/zwart-driehoek.jpg" width="640" height="360" loading="lazy" alt="Beeld uit de aflevering: Een zwarte driehoek!">
-          <span class="afl__titel">Een zwarte driehoek!</span>
-          <span class="afl__sub">zwart · driehoek</span>
+        <li><a class="afl" href="https://youtu.be/nrHy5-31vXU" target="_blank" rel="noopener noreferrer">
+          <img src="img/afleveringen/zwart-driehoek.jpg" width="640" height="360" loading="lazy" alt="Bild aus der Folge: Ein schwarzes Dreieck!">
+          <span class="afl__titel">Ein schwarzes Dreieck!</span>
+          <span class="afl__sub">schwarz · Dreieck</span>
         </a></li>
       </ul>
+      <p class="lead" style="margin:36px 0 0">Zahlen, das Alphabet, Zoo, Bauernhof, Gemüse und Unter Wasser: Alle Reihen findest du in den <a href="https://www.youtube.com/@PimDerPostvogel/playlists" target="_blank" rel="noopener noreferrer">Playlists auf YouTube</a>.</p>
     </div>
   </section>
 
   <section class="sectie sectie--groen" aria-labelledby="hoe">
     <div class="wrap">
-      <h2 id="hoe">Zo gaat een aflevering</h2>
+      <h2 id="hoe">So läuft eine Folge ab</h2>
       <ol class="stappen">
-        <li>Tring tring! Pim komt aanvliegen met een pakje in zijn tas.</li>
-        <li>Pim geeft drie hints. Kan je kind raden wat erin zit?</li>
-        <li>Het pakje gaat open, en daar is het!</li>
-        <li>Samen zingen we het liedje van de aflevering.</li>
+        <li>Kling kling! Pim kommt mit einem Päckchen in seiner Tasche angeflogen.</li>
+        <li>Pim gibt drei Hinweise. Kann dein Kind erraten, was drin ist?</li>
+        <li>Das Päckchen geht auf, und da ist es!</li>
+        <li>Zusammen singen wir das Lied der Folge.</li>
       </ol>
     </div>
   </section>
@@ -216,26 +222,26 @@
   <section class="sectie" aria-labelledby="ouders">
     <div class="wrap ouders">
       <div>
-        <h2 id="ouders">Voor ouders</h2>
-        <p class="lead" style="margin-bottom:0">Pim de postvogel is gemaakt voor kinderen tot 7 jaar. De filmpjes zijn rustig, helder en volledig in het Nederlands.</p>
+        <h2 id="ouders">Für Eltern</h2>
+        <p class="lead" style="margin-bottom:0">Pim der Postvogel ist für Kinder bis 7 Jahre gemacht. Die Videos sind ruhig, klar und komplett auf Deutsch.</p>
       </div>
       <ul>
-        <li>Korte afleveringen van ongeveer anderhalve minuut</li>
-        <li>Duidelijke, vriendelijke stemmen en meezingliedjes</li>
-        <li>Eén leerdoel per aflevering, steeds herhaald</li>
-        <li>Op YouTube ingesteld als ‘gemaakt voor kinderen’</li>
+        <li>Kurze Folgen von etwa anderthalb Minuten</li>
+        <li>Deutliche, freundliche Stimmen und Lieder zum Mitsingen</li>
+        <li>Ein Lernziel pro Folge, immer wieder wiederholt</li>
+        <li>Auf YouTube als „speziell für Kinder“ eingestellt</li>
       </ul>
     </div>
   </section>
 
   <section class="sectie sectie--licht cta" aria-labelledby="kijken">
     <div class="wrap">
-      <h2 id="kijken">Volg Pim</h2>
-      <p>Bekijk de afleveringen op YouTube en volg Pim op Instagram en Facebook, dan mis je geen pakje van Pim.</p>
+      <h2 id="kijken">Folge Pim</h2>
+      <p>Schau dir die Folgen auf YouTube an und folge Pim auf Instagram und Facebook, dann verpasst du kein Päckchen von Pim.</p>
       <div class="volg">
-        <a class="knop knop--yt" href="https://www.youtube.com/@PimDePostvogel" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><polygon points="10,9 15.5,12 10,15" fill="currentColor"/></svg> YouTube</a>
-        <a class="knop knop--ig" href="https://www.instagram.com/pimdepostvogel/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg> Instagram</a>
-        <a class="knop knop--fb" href="https://www.facebook.com/pimdepostvogel/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.2h2.4l.4-2.8h-2.8V9.2c0-.8.2-1.4 1.4-1.4h1.5V5.3c-.3 0-1.1-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7V11H8.2v2.8h2.4V21h2.9z"/></svg> Facebook</a>
+        <a class="knop knop--yt" href="https://www.youtube.com/@PimDerPostvogel" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><polygon points="10,9 15.5,12 10,15" fill="currentColor"/></svg> YouTube</a>
+        <a class="knop knop--ig" href="https://www.instagram.com/pimderpostvogel/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg> Instagram</a>
+        <a class="knop knop--fb" href="https://www.facebook.com/profile.php?id=61597435937340" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.2h2.4l.4-2.8h-2.8V9.2c0-.8.2-1.4 1.4-1.4h1.5V5.3c-.3 0-1.1-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7V11H8.2v2.8h2.4V21h2.9z"/></svg> Facebook</a>
       </div>
     </div>
   </section>
@@ -243,17 +249,15 @@
 
 <footer class="footer">
   <div class="wrap">
-    <span>© 2026 Pim de postvogel · pimdepostvogel.nl</span>
-    <nav aria-label="Voettekst">
-      <a href="https://www.youtube.com/@PimDePostvogel" target="_blank" rel="noopener noreferrer">YouTube</a>
-      <a href="https://www.instagram.com/pimdepostvogel/" target="_blank" rel="noopener noreferrer">Instagram</a>
-      <a href="https://www.facebook.com/pimdepostvogel/" target="_blank" rel="noopener noreferrer">Facebook</a>
-      <a href="privacy.html" target="_blank" rel="noopener">Privacy</a>
-      <a href="mailto:pim@pimdepostvogel.nl">Contact</a>
-      <a href="#" data-cookie-instellingen>Cookie-instellingen</a>
+    <span>© 2026 Pim der Postvogel · pimderpostvogel.de</span>
+    <nav aria-label="Fußzeile">
+      <a href="https://www.youtube.com/@PimDerPostvogel" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="https://www.instagram.com/pimderpostvogel/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.facebook.com/profile.php?id=61597435937340" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="mailto:pim@pimderpostvogel.de">Kontakt</a>
     </nav>
   </div>
 </footer>
-<script src="cookies.js" defer></script>
 </body>
 </html>
