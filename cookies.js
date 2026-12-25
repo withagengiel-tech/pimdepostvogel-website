@@ -1,9 +1,10 @@
-/* Cookie-Auswahl, Google Tag Manager und Google Analytics.
-   Tag Manager (und damit Google Analytics) wird erst geladen, nachdem ein Besucher auf "Einverstanden" klickt.
+/* Cookie-Auswahl, Google Tag Manager, Google Analytics und Meta-Pixel.
+   Tag Manager (und damit Google Analytics und der Meta-Pixel) wird erst geladen, nachdem ein Besucher auf "Einverstanden" klickt.
    Ohne Auswahl oder bei "Lieber nicht" wird nichts von Google geladen. */
 (function () {
   var GTM_ID = 'GTM-5PXP69KR'; // GA4 (G-1PMTZM2R92) wird über Tag Manager geladen
-  var KEY = 'pim-de-cookies-v1';
+  var KEY = 'pim-de-cookies-v2'; // v2: Einwilligung umfasst jetzt auch den Meta-Pixel
+  try { localStorage.removeItem('pim-de-cookies-v1'); } catch (e) {}
 
   function lees() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function bewaar(w) { try { localStorage.setItem(KEY, w); } catch (e) {} }
@@ -31,7 +32,7 @@
     var domeinen = ['', location.hostname, '.' + location.hostname.replace(/^www\./, '')];
     document.cookie.split(';').forEach(function (c) {
       var naam = c.split('=')[0].trim();
-      if (naam.indexOf('_ga') === 0) {
+      if (naam.indexOf('_ga') === 0 || naam === '_fbp' || naam === '_fbc') {
         domeinen.forEach(function (d) {
           document.cookie = naam + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (d ? '; domain=' + d : '');
         });
@@ -53,7 +54,8 @@
     b.setAttribute('aria-label', 'Cookie-Auswahl');
     b.innerHTML =
       '<p><strong>Dürfen wir Cookies verwenden?</strong> ' +
-      'Mit deiner Einwilligung verwenden wir Google Analytics, um zu sehen, wie viele Besucher kommen und welche Folgen beliebt sind. ' +
+      'Mit deiner Einwilligung verwenden wir Google Analytics, um zu sehen, wie viele Besucher kommen und welche Folgen beliebt sind, ' +
+      'und den Meta-Pixel, um unsere Werbung auf Facebook und Instagram zu messen und zu verbessern. ' +
       'Auf dieser Website selbst gibt es keine Werbung. <a href="datenschutz.html">Mehr in unserer Datenschutzerklärung</a>.</p>' +
       '<div class="cookiebanner__knoppen">' +
       '<button type="button" class="cookieknop cookieknop--nee" data-keuze="nee">Lieber nicht</button>' +
@@ -97,7 +99,7 @@
 
   var keuze = lees();
   if (keuze === 'ja') laadAnalytics();
-  else wisTrackingCookies(); // ohne Einwilligung nie Analytics-Cookies stehen lassen
+  else wisTrackingCookies(); // ohne Einwilligung nie Analytics- oder Meta-Cookies stehen lassen
   if (!keuze) {
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', toonBanner);
     else toonBanner();
